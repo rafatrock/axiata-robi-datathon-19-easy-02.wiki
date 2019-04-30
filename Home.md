@@ -10,7 +10,7 @@ Through this contest, the organiser provided 3 sets of problems on the real data
 https://axiata.com/datathon/bd/axiata-datathon-terms-and-conditions.pdf
 ```
 
-## Problem 01: Find the Top 5 Popular Phone Model
+## Problem 02: Find the Top 5 Popular Phone Model
 
 ### Objective
 First, we need to extract the data and then need to understand its format, size and dimension. Then go through to the data description and understand more about the relationship between different fields and tables and how to get the desired outcome from SQL, filter or ML algorithm.
