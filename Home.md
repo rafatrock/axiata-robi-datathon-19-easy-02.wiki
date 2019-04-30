@@ -17,7 +17,7 @@ First, we need to extract the data and then need to understand its format, size 
 
 ### Strategy
 
-Before we look at the data description, let's look at the dataset for this problem. The desired dataset is an `unstructured dataset` named `week_22_35_revenue_sample_1.csv` with a size of `1.49 GB`. 
+Before we look at the data description, let's look at the dataset for this problem. The desired dataset is an `unstructured dataset` named `devices.csv` with a size of `1.98 GB`. 
 
 ![Apache Spark](https://databricks.com/wp-content/uploads/2017/02/blog-illustration-01.png)
 
@@ -34,8 +34,11 @@ Before we look at the data description, let's look at the dataset for this probl
 | Fields  | Explanation |
 | ------------- | ------------- |
 | **msisdn** | Phone Number  |
-| **week_number**  | Week number in 2016  |
-| **revenue_usd**  | MSISDN revenue from week 22 to week 35  |
+| **imei_tac**  | Phone IMEI  |
+| **brand_name**  | Phone Brand  |
+| **model_name**  | Phone Model Name  |
+| **os_name**  | Phone Operating System  |
+| **os_vendor**  | Phone Operating System Vendor  |
 
 
 ### ETL vs ELT
